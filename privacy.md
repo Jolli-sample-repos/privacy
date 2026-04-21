@@ -20,6 +20,13 @@ Usage Data: Queries submitted to the Services, AI-generated responses, interacti
 Location Data: Approximate location derived from IP address, collected automatically upon visiting the website. We do not collect precise (GPS-level) geolocation data.
 Integration Content:When you connect third-party enterprise tools (such as GitHub, Atlassian, or Notion), we index and store content from those sources on your organization's behalf. This content may incidentally contain personal data such as names in commit messages, author information, or user mentions. This data is collected when your organization connects an integration and Jolli performs its initial and ongoing indexing.
 Other Voluntary Information: Any other Personal Information you voluntarily share with us while using or interacting with the Services, such as through contact forms, support requests, or feedback submissions.
+  
+**IDE Plugin (JolliMemory):** When using our JolliMemory plugin for IntelliJ IDEA or VS Code, commit summaries and related metadata
+   are generated and stored locally on your device by default. If you choose to use AI-powered features (e.g., commit summary      
+  generation, AI commit messages), your code diffs and AI session transcripts may be sent to third-party AI providers (e.g.,         
+  Anthropic) using your own API key. If you choose to push summaries to Jolli Space, commit summaries and related metadata will be 
+  transmitted to our servers. The plugin does not collect telemetry or usage analytics.
+  
 All Personal Information you provide must be true, complete, and accurate. Please notify us of any changes.
 
 Information Collected Automatically
